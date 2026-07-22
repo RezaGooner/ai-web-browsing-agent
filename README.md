@@ -14,7 +14,7 @@ ai-web-browsing-agent/
 
 ```
 
-<img width="1444" height="1044" alt="image" src="https://github.com/user-attachments/assets/0f29c532-8ebd-4401-b0c5-c52f4188fa05" />
+<img width="1083" height="783" alt="image" src="https://github.com/user-attachments/assets/0f29c532-8ebd-4401-b0c5-c52f4188fa05" />
 
 
 
