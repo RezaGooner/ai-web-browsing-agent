@@ -1,6 +1,18 @@
 # ai-web-browsing-agent
 
+```
+ai-web-browsing-agent/
+│
+├── main.py
+├── config.py
+├── history_manager.py
+├── web_agent.py
+├── web_agent_gui.py
+├── requirements.txt
+├── .env
+└── search_history.json      # create after first use
 
+```
 
 
 
